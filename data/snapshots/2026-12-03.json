@@ -671,11 +671,11 @@
     "in_review_count": 19
   },
   "traffic": {
-    "as_of_date": null,
-    "views": 0,
-    "unique_views": 0,
-    "clones": 0,
-    "unique_clones": 0,
+    "as_of_date": "2026-12-03",
+    "views": 920,
+    "unique_views": 112,
+    "clones": 9596,
+    "unique_clones": 360,
     "top_referrers": [
       {
         "referrer": "github.com",
