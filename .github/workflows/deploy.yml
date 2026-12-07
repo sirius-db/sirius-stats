@@ -19,7 +19,12 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      # Gated on outcome == 'success', not just a non-empty page_url -- deploy-pages@v4 sets
+      # page_url right after creating the deployment, before it polls for final status, so a
+      # failed first attempt (e.g. the status poll itself erroring out) can still leave a
+      # non-empty page_url behind. A plain `||` would pick that stale URL over the retry's real
+      # one whenever both happen to be set.
+      url: ${{ steps.deployment.outcome == 'success' && steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
 
@@ -34,5 +39,23 @@ jobs:
         with:
           path: site/
 
+      # One automatic retry for transient GitHub Pages/Actions platform failures (observed: a
+      # missing-artifact race and a generic "Deployment failed, try again later" from GitHub's
+      # own Pages backend, each followed by a clean success on the very next run -- not a bug in
+      # this repo's own build/deploy logic). continue-on-error on the first attempt is what lets
+      # the retry step evaluate at all; a normal failure would stop the job before it got there.
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      # A short, bounded wait before retrying -- if the first failure was a missing-artifact
+      # race (GitHub's artifact metadata not yet visible when deploy-pages@v4 looked it up, as
+      # in the "Found 0 artifact(s)" failure this retry was added for), an immediate retry could
+      # hit the exact same race. 15s is a guess at a safe margin, not a measured number.
+      - name: Wait before retrying deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 15
+
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
