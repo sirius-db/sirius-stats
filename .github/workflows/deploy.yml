@@ -19,7 +19,9 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      # Falls back to the retry's URL if the first attempt failed -- both ids never produce a
+      # URL at the same time, since deployment_retry only runs when deployment did not succeed.
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
 
@@ -34,5 +36,15 @@ jobs:
         with:
           path: site/
 
+      # One automatic retry for transient GitHub Pages/Actions platform failures (observed: a
+      # missing-artifact race and a generic "Deployment failed, try again later" from GitHub's
+      # own Pages backend, each followed by a clean success on the very next run -- not a bug in
+      # this repo's own build/deploy logic). continue-on-error on the first attempt is what lets
+      # the retry step evaluate at all; a normal failure would stop the job before it got there.
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
