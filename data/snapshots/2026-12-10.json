@@ -1,0 +1,931 @@
+{
+  "date": "2026-12-10",
+  "collected_at": "2026-12-11T15:36:43Z",
+  "trigger": "schedule",
+  "repo": {
+    "stars": 1151,
+    "forks": 157,
+    "watchers": 13,
+    "open_issues": 300,
+    "open_prs": 155,
+    "contributors": 62
+  },
+  "activity": {
+    "issues_opened": 18,
+    "issues_closed": 4,
+    "prs_opened": 20,
+    "prs_merged": 8,
+    "prs_closed": 10,
+    "commits": 9,
+    "files_changed": 178,
+    "additions": 11043,
+    "deletions": 3043,
+    "top_committers": [
+      {
+        "login": "mbrobbel",
+        "commits": 2
+      },
+      {
+        "login": "dependabot[bot]",
+        "commits": 2
+      },
+      {
+        "login": "ran-yuan-rui",
+        "commits": 2
+      },
+      {
+        "login": "mike-wendt",
+        "commits": 1
+      },
+      {
+        "login": "Jedi18",
+        "commits": 1
+      },
+      {
+        "login": "giancao",
+        "commits": 1
+      }
+    ]
+  },
+  "labels": {
+    "priority_counts": {
+      "! - P0": {
+        "issues": 5,
+        "prs": 1,
+        "color": "b60205"
+      },
+      "! - P1": {
+        "issues": 33,
+        "prs": 7,
+        "color": "d93f0b"
+      },
+      "! - P2": {
+        "issues": 58,
+        "prs": 0,
+        "color": "fbca04"
+      },
+      "! - P3": {
+        "issues": 16,
+        "prs": 11,
+        "color": "9198a1"
+      }
+    },
+    "other_counts": {
+      "bug": {
+        "issues": 44,
+        "prs": 0,
+        "color": "d73a4a"
+      },
+      "feat": {
+        "issues": 85,
+        "prs": 0,
+        "color": "a2eeef"
+      },
+      "chore": {
+        "issues": 4,
+        "prs": 0,
+        "color": "1abc4b"
+      },
+      "distributed-sirius": {
+        "issues": 23,
+        "prs": 0,
+        "color": "1d76db"
+      },
+      "docs": {
+        "issues": 3,
+        "prs": 1,
+        "color": "0075ca"
+      },
+      "governance": {
+        "issues": 4,
+        "prs": 2,
+        "color": "525877"
+      },
+      "starrocks": {
+        "issues": 29,
+        "prs": 0,
+        "color": "327D8C"
+      },
+      "ci": {
+        "issues": 6,
+        "prs": 1,
+        "color": "e7ce1d"
+      },
+      "duckdb": {
+        "issues": 11,
+        "prs": 1,
+        "color": "FFF100"
+      },
+      "perf": {
+        "issues": 19,
+        "prs": 0,
+        "color": "044b1c"
+      },
+      "good first issue": {
+        "issues": 1,
+        "prs": 0,
+        "color": "7057ff"
+      },
+      "quent": {
+        "issues": 5,
+        "prs": 0,
+        "color": "a249b6"
+      },
+      "telemetry": {
+        "issues": 5,
+        "prs": 0,
+        "color": "aaaaaa"
+      },
+      "stability": {
+        "issues": 4,
+        "prs": 0,
+        "color": "cb8bd3"
+      },
+      "dynamic-filters": {
+        "issues": 9,
+        "prs": 0,
+        "color": "1d76db"
+      },
+      "memory": {
+        "issues": 8,
+        "prs": 0,
+        "color": "c46edb"
+      },
+      "IO": {
+        "issues": 9,
+        "prs": 0,
+        "color": "1f6e6b"
+      },
+      "benchmarking": {
+        "issues": 3,
+        "prs": 0,
+        "color": "08d901"
+      },
+      "multi-gpu": {
+        "issues": 12,
+        "prs": 0,
+        "color": "60ed43"
+      },
+      "test": {
+        "issues": 2,
+        "prs": 0,
+        "color": "4f55db"
+      },
+      "releases": {
+        "issues": 2,
+        "prs": 0,
+        "color": "29093c"
+      }
+    },
+    "priority_issues_stale_top10": [
+      {
+        "number": 1730,
+        "title": "Support CPU fallback for queries on S3 data",
+        "url": "https://github.com/sirius-db/sirius/issues/1730",
+        "updated_at": "2026-10-06T05:36:26Z",
+        "priority_label": "! - P0"
+      },
+      {
+        "number": 1743,
+        "title": "Running TPC-DS on Sirius",
+        "url": "https://github.com/sirius-db/sirius/issues/1743",
+        "updated_at": "2026-10-14T10:07:22Z",
+        "priority_label": "! - P0"
+      },
+      {
+        "number": 2017,
+        "title": "feat: scalable ungrouped COUNT(DISTINCT) for large distinct counts",
+        "url": "https://github.com/sirius-db/sirius/issues/2017",
+        "updated_at": "2026-10-14T10:12:59Z",
+        "priority_label": "! - P0"
+      },
+      {
+        "number": 2065,
+        "title": "Functional Nightly TPCDS",
+        "url": "https://github.com/sirius-db/sirius/issues/2065",
+        "updated_at": "2026-12-04T20:13:43Z",
+        "priority_label": "! - P0"
+      },
+      {
+        "number": 1745,
+        "title": "Supporting Window Function",
+        "url": "https://github.com/sirius-db/sirius/issues/1745",
+        "updated_at": "2026-12-07T14:37:28Z",
+        "priority_label": "! - P0"
+      },
+      {
+        "number": 946,
+        "title": "Introduce Compression System into Sirius",
+        "url": "https://github.com/sirius-db/sirius/issues/946",
+        "updated_at": "2026-08-19T19:37:51Z",
+        "priority_label": "! - P1"
+      },
+      {
+        "number": 951,
+        "title": "Optimize selection of compressors for TPC-H and TPC-DS data sets",
+        "url": "https://github.com/sirius-db/sirius/issues/951",
+        "updated_at": "2026-08-19T19:37:54Z",
+        "priority_label": "! - P1"
+      },
+      {
+        "number": 1015,
+        "title": "Dynamic table filters: follow-ups & roadmap (Phase 1)",
+        "url": "https://github.com/sirius-db/sirius/issues/1015",
+        "updated_at": "2026-08-19T19:37:59Z",
+        "priority_label": "! - P1"
+      },
+      {
+        "number": 1312,
+        "title": "Prefetch cache returns silently wrong results on multi-GPU",
+        "url": "https://github.com/sirius-db/sirius/issues/1312",
+        "updated_at": "2026-08-19T19:38:56Z",
+        "priority_label": "! - P1"
+      },
+      {
+        "number": 1620,
+        "title": "Deferred dynamic-filter architectural follow-ups from the SIP reviews",
+        "url": "https://github.com/sirius-db/sirius/issues/1620",
+        "updated_at": "2026-08-24T20:32:43Z",
+        "priority_label": "! - P1"
+      }
+    ],
+    "priority_prs_stale_top10": [
+      {
+        "number": 1581,
+        "title": "perf(planner): eager aggregation pushdown below equi-joins (TPC-H q13)",
+        "url": "https://github.com/sirius-db/sirius/pull/1581",
+        "updated_at": "2026-11-18T13:33:56Z",
+        "priority_label": "! - P0"
+      },
+      {
+        "number": 1588,
+        "title": "perf(planner): fuse twin same-table scans behind a shared dynamic filter",
+        "url": "https://github.com/sirius-db/sirius/pull/1588",
+        "updated_at": "2026-11-12T22:59:11Z",
+        "priority_label": "! - P1"
+      },
+      {
+        "number": 1585,
+        "title": "perf(concat): lock-free readiness hint and taskless single-batch forwarding",
+        "url": "https://github.com/sirius-db/sirius/pull/1585",
+        "updated_at": "2026-11-12T22:59:11Z",
+        "priority_label": "! - P1"
+      },
+      {
+        "number": 1582,
+        "title": "perf(scan): serve GPU-pinned scans as views instead of per-query copies",
+        "url": "https://github.com/sirius-db/sirius/pull/1582",
+        "updated_at": "2026-11-12T22:59:11Z",
+        "priority_label": "! - P1"
+      },
+      {
+        "number": 1429,
+        "title": "feat(dynamic filter): Add TopK dynamic filter",
+        "url": "https://github.com/sirius-db/sirius/pull/1429",
+        "updated_at": "2026-11-12T22:59:11Z",
+        "priority_label": "! - P1"
+      },
+      {
+        "number": 1427,
+        "title": "perf(dynamic filter): push dynamic filter below D2H copy",
+        "url": "https://github.com/sirius-db/sirius/pull/1427",
+        "updated_at": "2026-11-12T22:59:11Z",
+        "priority_label": "! - P1"
+      },
+      {
+        "number": 1487,
+        "title": "perf(partition): hybrid zero-copy hash partitioning",
+        "url": "https://github.com/sirius-db/sirius/pull/1487",
+        "updated_at": "2026-11-12T22:59:12Z",
+        "priority_label": "! - P1"
+      },
+      {
+        "number": 1180,
+        "title": "feat(telemetry): per-operator activity in the quent operator timeline",
+        "url": "https://github.com/sirius-db/sirius/pull/1180",
+        "updated_at": "2026-11-12T22:59:12Z",
+        "priority_label": "! - P1"
+      },
+      {
+        "number": 1542,
+        "title": "fix(config): validate low-level memory spaces",
+        "url": "https://github.com/sirius-db/sirius/pull/1542",
+        "updated_at": "2026-11-12T22:59:11Z",
+        "priority_label": "! - P3"
+      },
+      {
+        "number": 1538,
+        "title": "refactor(config): simplify automatic join sizing",
+        "url": "https://github.com/sirius-db/sirius/pull/1538",
+        "updated_at": "2026-11-12T22:59:11Z",
+        "priority_label": "! - P3"
+      }
+    ],
+    "other_issues_stale_top10": [
+      {
+        "number": 840,
+        "title": "Resource management API",
+        "url": "https://github.com/sirius-db/sirius/issues/840",
+        "updated_at": "2026-05-29T19:55:53Z",
+        "labels": [
+          "memory",
+          "starrocks"
+        ]
+      },
+      {
+        "number": 1012,
+        "title": "Dynamic filters: tune gate / L2-fit / domain-coverage heuristics",
+        "url": "https://github.com/sirius-db/sirius/issues/1012",
+        "updated_at": "2026-06-26T17:47:32Z",
+        "labels": [
+          "feat",
+          "benchmarking",
+          "dynamic-filters"
+        ]
+      },
+      {
+        "number": 1013,
+        "title": "Dynamic filters: NDV/cardinality-based build-side pruning",
+        "url": "https://github.com/sirius-db/sirius/issues/1013",
+        "updated_at": "2026-06-26T17:47:33Z",
+        "labels": [
+          "feat",
+          "dynamic-filters"
+        ]
+      },
+      {
+        "number": 1090,
+        "title": "Reflect engine failures via readiness flag in heartbeat",
+        "url": "https://github.com/sirius-db/sirius/issues/1090",
+        "updated_at": "2026-07-07T08:53:01Z",
+        "labels": [
+          "starrocks"
+        ]
+      },
+      {
+        "number": 1473,
+        "title": "feat: choose which GPUs a query is admitted onto, not just how many",
+        "url": "https://github.com/sirius-db/sirius/issues/1473",
+        "updated_at": "2026-08-11T14:32:15Z",
+        "labels": [
+          "feat"
+        ]
+      },
+      {
+        "number": 730,
+        "title": "S3 RDMA Support",
+        "url": "https://github.com/sirius-db/sirius/issues/730",
+        "updated_at": "2026-08-19T19:34:44Z",
+        "labels": [
+          "feat",
+          "IO"
+        ]
+      },
+      {
+        "number": 798,
+        "title": "Prefetch cache: one lock per .db file serializes inserts/reads across all tables",
+        "url": "https://github.com/sirius-db/sirius/issues/798",
+        "updated_at": "2026-08-19T19:34:48Z",
+        "labels": [
+          "IO",
+          "duckdb"
+        ]
+      },
+      {
+        "number": 636,
+        "title": "New expression executor should select execution strategy based on statistics, expresion complexity, etc.",
+        "url": "https://github.com/sirius-db/sirius/issues/636",
+        "updated_at": "2026-08-19T19:37:42Z",
+        "labels": [
+          "duckdb"
+        ]
+      },
+      {
+        "number": 943,
+        "title": "Allow original and failed tasks to be linked in instrumentation",
+        "url": "https://github.com/sirius-db/sirius/issues/943",
+        "updated_at": "2026-08-19T19:37:50Z",
+        "labels": [
+          "feat",
+          "telemetry"
+        ]
+      },
+      {
+        "number": 1015,
+        "title": "Dynamic table filters: follow-ups & roadmap (Phase 1)",
+        "url": "https://github.com/sirius-db/sirius/issues/1015",
+        "updated_at": "2026-08-19T19:37:59Z",
+        "labels": [
+          "dynamic-filters"
+        ]
+      }
+    ],
+    "other_prs_stale_top10": [
+      {
+        "number": 2516,
+        "title": "build: prune NVIDIA static libraries to targeted GPU archs",
+        "url": "https://github.com/sirius-db/sirius/pull/2516",
+        "updated_at": "2026-11-18T10:42:03Z",
+        "labels": [
+          "duckdb"
+        ]
+      },
+      {
+        "number": 2999,
+        "title": "docs(governance): add collaborator role, change to self-nominations, and add nomination template",
+        "url": "https://github.com/sirius-db/sirius/pull/2999",
+        "updated_at": "2026-12-10T21:15:34Z",
+        "labels": [
+          "docs",
+          "governance"
+        ]
+      },
+      {
+        "number": 2966,
+        "title": "ci(stale): add new stale issue and pr workflow",
+        "url": "https://github.com/sirius-db/sirius/pull/2966",
+        "updated_at": "2026-12-11T15:07:11Z",
+        "labels": [
+          "ci",
+          "governance"
+        ]
+      }
+    ],
+    "untriaged_counts": {
+      "issues": 70,
+      "prs": 133
+    }
+  },
+  "reviews": {
+    "first_review_latencies_hours": [
+      1.1,
+      1.23,
+      4.7,
+      59.84,
+      9.9,
+      99.5,
+      0.79
+    ],
+    "zero_review_nondraft_count": 3,
+    "nondraft_touched_count": 19,
+    "pr_sizes_vs_latency": [
+      {
+        "number": 2998,
+        "size": 22,
+        "first_review_latency_hours": 1.1
+      },
+      {
+        "number": 2997,
+        "size": 8,
+        "first_review_latency_hours": 1.23
+      },
+      {
+        "number": 2986,
+        "size": 92,
+        "first_review_latency_hours": 4.7
+      },
+      {
+        "number": 2926,
+        "size": 242,
+        "first_review_latency_hours": 59.84
+      },
+      {
+        "number": 2913,
+        "size": 2585,
+        "first_review_latency_hours": 9.9
+      },
+      {
+        "number": 2894,
+        "size": 950,
+        "first_review_latency_hours": 99.5
+      },
+      {
+        "number": 2615,
+        "size": 4451,
+        "first_review_latency_hours": 0.79
+      }
+    ],
+    "pending_reviews_by_team": {
+      "sirius-core": [
+        {
+          "number": 2804,
+          "title": "perf(planner): share one scan between an outer query and its uncorrelated scalar aggregate subquery",
+          "url": "https://github.com/sirius-db/sirius/pull/2804"
+        },
+        {
+          "number": 2878,
+          "title": "feat(exec): give GPU tasks a HOST result reservation",
+          "url": "https://github.com/sirius-db/sirius/pull/2878"
+        },
+        {
+          "number": 2864,
+          "title": "test: faster build and unit-test run with the same test cases (SQL test files, earlier test compile, lighter heavy tests)",
+          "url": "https://github.com/sirius-db/sirius/pull/2864"
+        },
+        {
+          "number": 2928,
+          "title": "refactor(sort): share range boundaries through a layout object wired at planning",
+          "url": "https://github.com/sirius-db/sirius/pull/2928"
+        },
+        {
+          "number": 2964,
+          "title": "feat(exchange): let an ordered gather's waiting batches spill",
+          "url": "https://github.com/sirius-db/sirius/pull/2964"
+        },
+        {
+          "number": 2976,
+          "title": "fix(expression): keep 8- and 16-bit integer arithmetic out of the cuDF AST",
+          "url": "https://github.com/sirius-db/sirius/pull/2976"
+        },
+        {
+          "number": 3009,
+          "title": "fix: make GPU call-site resources and streams explicit",
+          "url": "https://github.com/sirius-db/sirius/pull/3009"
+        },
+        {
+          "number": 2892,
+          "title": "perf(partition): a hash PARTITION on a PARTIAL port waits for a full input group (Q13 at SF300000: 557 s to 109 to 194 s)",
+          "url": "https://github.com/sirius-db/sirius/pull/2892"
+        },
+        {
+          "number": 2710,
+          "title": "feat(scan): prepare Paimon snapshots with native workers",
+          "url": "https://github.com/sirius-db/sirius/pull/2710"
+        },
+        {
+          "number": 2772,
+          "title": "feat(scheduler): take the best-ranked task, pinned or not; opt-in downstream-first ranking",
+          "url": "https://github.com/sirius-db/sirius/pull/2772"
+        },
+        {
+          "number": 2792,
+          "title": "fix(sort): a worker sizes its range partitions for its share of the planner's row estimate",
+          "url": "https://github.com/sirius-db/sirius/pull/2792"
+        },
+        {
+          "number": 2778,
+          "title": "fix(planner): size a right semi join's kept side per worker and from its scan range",
+          "url": "https://github.com/sirius-db/sirius/pull/2778"
+        },
+        {
+          "number": 2980,
+          "title": "perf: hash PARTITION takes input batches in groups; partial aggregates sent while scans run",
+          "url": "https://github.com/sirius-db/sirius/pull/2980"
+        },
+        {
+          "number": 2971,
+          "title": "perf(distributed): size a join's shared Bloom filter from the rows each worker builds",
+          "url": "https://github.com/sirius-db/sirius/pull/2971"
+        },
+        {
+          "number": 2979,
+          "title": "perf(join): stream RIGHT joins and carry a counted outer-join column as a one-byte flag",
+          "url": "https://github.com/sirius-db/sirius/pull/2979"
+        },
+        {
+          "number": 2801,
+          "title": "fix(compression): a full device in the codec is a retryable out-of-memory, not a fatal error",
+          "url": "https://github.com/sirius-db/sirius/pull/2801"
+        }
+      ],
+      "sirius-cmake": [
+        {
+          "number": 2328,
+          "title": "feat(ducklake): support GPU scans for local DuckLake tables",
+          "url": "https://github.com/sirius-db/sirius/pull/2328"
+        },
+        {
+          "number": 2957,
+          "title": "feat(memory): let operators hold GPU memory across tasks",
+          "url": "https://github.com/sirius-db/sirius/pull/2957"
+        },
+        {
+          "number": 2976,
+          "title": "fix(expression): keep 8- and 16-bit integer arithmetic out of the cuDF AST",
+          "url": "https://github.com/sirius-db/sirius/pull/2976"
+        },
+        {
+          "number": 2892,
+          "title": "perf(partition): a hash PARTITION on a PARTIAL port waits for a full input group (Q13 at SF300000: 557 s to 109 to 194 s)",
+          "url": "https://github.com/sirius-db/sirius/pull/2892"
+        }
+      ],
+      "sirius-io": [
+        {
+          "number": 2940,
+          "title": "fix(scan): pin each distributed worker\u2019s Parquet shard",
+          "url": "https://github.com/sirius-db/sirius/pull/2940"
+        },
+        {
+          "number": 2864,
+          "title": "test: faster build and unit-test run with the same test cases (SQL test files, earlier test compile, lighter heavy tests)",
+          "url": "https://github.com/sirius-db/sirius/pull/2864"
+        },
+        {
+          "number": 2784,
+          "title": "feat(memory): group GPUs into islands of mutual pool access",
+          "url": "https://github.com/sirius-db/sirius/pull/2784"
+        },
+        {
+          "number": 2957,
+          "title": "feat(memory): let operators hold GPU memory across tasks",
+          "url": "https://github.com/sirius-db/sirius/pull/2957"
+        },
+        {
+          "number": 2801,
+          "title": "fix(compression): a full device in the codec is a retryable out-of-memory, not a fatal error",
+          "url": "https://github.com/sirius-db/sirius/pull/2801"
+        }
+      ],
+      "sirius-python": [
+        {
+          "number": 2864,
+          "title": "test: faster build and unit-test run with the same test cases (SQL test files, earlier test compile, lighter heavy tests)",
+          "url": "https://github.com/sirius-db/sirius/pull/2864"
+        },
+        {
+          "number": 2817,
+          "title": "feat(telemetry): label standard benchmark harness runs",
+          "url": "https://github.com/sirius-db/sirius/pull/2817"
+        }
+      ],
+      "sirius-docs": [
+        {
+          "number": 2864,
+          "title": "test: faster build and unit-test run with the same test cases (SQL test files, earlier test compile, lighter heavy tests)",
+          "url": "https://github.com/sirius-db/sirius/pull/2864"
+        }
+      ],
+      "sirius-telemetry": [
+        {
+          "number": 2722,
+          "title": "feat(telemetry): add Quent browser analyzer and bundle generator",
+          "url": "https://github.com/sirius-db/sirius/pull/2722"
+        }
+      ]
+    },
+    "draft_pr_count": 118,
+    "idle_prs": [],
+    "zero_review_prs": [
+      {
+        "number": 2826,
+        "title": "feat: TPC-DS power throughput metrics measurement",
+        "url": "https://github.com/sirius-db/sirius/pull/2826"
+      },
+      {
+        "number": 2984,
+        "title": "test: stabilize signed-zero aggregate reuse comparison",
+        "url": "https://github.com/sirius-db/sirius/pull/2984"
+      },
+      {
+        "number": 2784,
+        "title": "feat(memory): group GPUs into islands of mutual pool access",
+        "url": "https://github.com/sirius-db/sirius/pull/2784"
+      },
+      {
+        "number": 2928,
+        "title": "refactor(sort): share range boundaries through a layout object wired at planning",
+        "url": "https://github.com/sirius-db/sirius/pull/2928"
+      },
+      {
+        "number": 2964,
+        "title": "feat(exchange): let an ordered gather's waiting batches spill",
+        "url": "https://github.com/sirius-db/sirius/pull/2964"
+      },
+      {
+        "number": 2976,
+        "title": "fix(expression): keep 8- and 16-bit integer arithmetic out of the cuDF AST",
+        "url": "https://github.com/sirius-db/sirius/pull/2976"
+      },
+      {
+        "number": 2892,
+        "title": "perf(partition): a hash PARTITION on a PARTIAL port waits for a full input group (Q13 at SF300000: 557 s to 109 to 194 s)",
+        "url": "https://github.com/sirius-db/sirius/pull/2892"
+      },
+      {
+        "number": 3017,
+        "title": "test(vss): the ANN underfill test probes more lists when the nearest ones are empty",
+        "url": "https://github.com/sirius-db/sirius/pull/3017"
+      },
+      {
+        "number": 2772,
+        "title": "feat(scheduler): take the best-ranked task, pinned or not; opt-in downstream-first ranking",
+        "url": "https://github.com/sirius-db/sirius/pull/2772"
+      },
+      {
+        "number": 2792,
+        "title": "fix(sort): a worker sizes its range partitions for its share of the planner's row estimate",
+        "url": "https://github.com/sirius-db/sirius/pull/2792"
+      },
+      {
+        "number": 2980,
+        "title": "perf: hash PARTITION takes input batches in groups; partial aggregates sent while scans run",
+        "url": "https://github.com/sirius-db/sirius/pull/2980"
+      },
+      {
+        "number": 2971,
+        "title": "perf(distributed): size a join's shared Bloom filter from the rows each worker builds",
+        "url": "https://github.com/sirius-db/sirius/pull/2971"
+      },
+      {
+        "number": 2979,
+        "title": "perf(join): stream RIGHT joins and carry a counted outer-join column as a one-byte flag",
+        "url": "https://github.com/sirius-db/sirius/pull/2979"
+      },
+      {
+        "number": 2801,
+        "title": "fix(compression): a full device in the codec is a retryable out-of-memory, not a fatal error",
+        "url": "https://github.com/sirius-db/sirius/pull/2801"
+      }
+    ],
+    "in_review_count": 23
+  },
+  "traffic": {
+    "as_of_date": null,
+    "views": 0,
+    "unique_views": 0,
+    "clones": 0,
+    "unique_clones": 0,
+    "top_referrers": [
+      {
+        "referrer": "github.com",
+        "count": 388,
+        "uniques": 103
+      },
+      {
+        "referrer": "Google",
+        "count": 117,
+        "uniques": 96
+      },
+      {
+        "referrer": "sirius-db.com",
+        "count": 56,
+        "uniques": 47
+      },
+      {
+        "referrer": "developer.nvidia.com",
+        "count": 39,
+        "uniques": 32
+      },
+      {
+        "referrer": "duckdb.org",
+        "count": 13,
+        "uniques": 12
+      },
+      {
+        "referrer": "teams.public.onecdn.static.microsoft",
+        "count": 13,
+        "uniques": 10
+      },
+      {
+        "referrer": "chorus.aws.dev",
+        "count": 12,
+        "uniques": 4
+      },
+      {
+        "referrer": "linkedin.com",
+        "count": 9,
+        "uniques": 7
+      },
+      {
+        "referrer": "Bing",
+        "count": 6,
+        "uniques": 6
+      },
+      {
+        "referrer": "claude.ai",
+        "count": 5,
+        "uniques": 1
+      }
+    ],
+    "top_paths": [
+      {
+        "path": "/sirius-db/sirius/pulls",
+        "count": 1004,
+        "uniques": 48
+      },
+      {
+        "path": "/sirius-db/sirius",
+        "count": 923,
+        "uniques": 319
+      },
+      {
+        "path": "/sirius-db/sirius/issues",
+        "count": 367,
+        "uniques": 59
+      },
+      {
+        "path": "/sirius-db/sirius/commits/main",
+        "count": 109,
+        "uniques": 19
+      },
+      {
+        "path": "/sirius-db/sirius/pull/2622",
+        "count": 100,
+        "uniques": 11
+      },
+      {
+        "path": "/sirius-db/sirius/pull/2623",
+        "count": 100,
+        "uniques": 8
+      },
+      {
+        "path": "/sirius-db/sirius/pull/2780",
+        "count": 67,
+        "uniques": 4
+      },
+      {
+        "path": "/sirius-db/sirius/pull/2649",
+        "count": 54,
+        "uniques": 4
+      },
+      {
+        "path": "/sirius-db/sirius/pull/2862",
+        "count": 50,
+        "uniques": 6
+      },
+      {
+        "path": "/sirius-db/sirius/pull/2529",
+        "count": 45,
+        "uniques": 11
+      }
+    ]
+  },
+  "releases": [
+    {
+      "tag": "latest",
+      "asset": "LICENSE",
+      "download_count": 0
+    },
+    {
+      "tag": "latest",
+      "asset": "MANIFEST.sha256",
+      "download_count": 0
+    },
+    {
+      "tag": "latest",
+      "asset": "sirius-linux_amd64-cuda12.duckdb_extension.gz",
+      "download_count": 0
+    },
+    {
+      "tag": "latest",
+      "asset": "sirius-linux_amd64-cuda13.duckdb_extension.gz",
+      "download_count": 0
+    },
+    {
+      "tag": "latest",
+      "asset": "sirius-linux_arm64-cuda12.duckdb_extension.gz",
+      "download_count": 0
+    },
+    {
+      "tag": "latest",
+      "asset": "sirius-linux_arm64-cuda13.duckdb_extension.gz",
+      "download_count": 0
+    },
+    {
+      "tag": "latest",
+      "asset": "THIRD_PARTY_NOTICES-linux_amd64-cuda12.txt",
+      "download_count": 0
+    },
+    {
+      "tag": "latest",
+      "asset": "THIRD_PARTY_NOTICES-linux_amd64-cuda13.txt",
+      "download_count": 0
+    },
+    {
+      "tag": "latest",
+      "asset": "THIRD_PARTY_NOTICES-linux_arm64-cuda12.txt",
+      "download_count": 0
+    },
+    {
+      "tag": "latest",
+      "asset": "THIRD_PARTY_NOTICES-linux_arm64-cuda13.txt",
+      "download_count": 0
+    },
+    {
+      "tag": "stable",
+      "asset": "MANIFEST.sha256",
+      "download_count": 39
+    },
+    {
+      "tag": "stable",
+      "asset": "sirius-linux_amd64-cuda12.duckdb_extension.gz",
+      "download_count": 39
+    },
+    {
+      "tag": "stable",
+      "asset": "sirius-linux_amd64-cuda13.duckdb_extension.gz",
+      "download_count": 841
+    },
+    {
+      "tag": "stable",
+      "asset": "sirius-linux_arm64-cuda12.duckdb_extension.gz",
+      "download_count": 5
+    },
+    {
+      "tag": "stable",
+      "asset": "sirius-linux_arm64-cuda13.duckdb_extension.gz",
+      "download_count": 10
+    }
+  ]
+}
