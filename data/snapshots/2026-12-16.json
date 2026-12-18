@@ -775,11 +775,11 @@
     "in_review_count": 38
   },
   "traffic": {
-    "as_of_date": null,
-    "views": 0,
-    "unique_views": 0,
-    "clones": 0,
-    "unique_clones": 0,
+    "as_of_date": "2026-12-16",
+    "views": 854,
+    "unique_views": 83,
+    "clones": 5005,
+    "unique_clones": 359,
     "top_referrers": [
       {
         "referrer": "github.com",
