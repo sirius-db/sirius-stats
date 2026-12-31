@@ -877,11 +877,11 @@
     "in_review_count": 29
   },
   "traffic": {
-    "as_of_date": null,
-    "views": 0,
-    "unique_views": 0,
-    "clones": 0,
-    "unique_clones": 0,
+    "as_of_date": "2026-12-29",
+    "views": 344,
+    "unique_views": 85,
+    "clones": 2276,
+    "unique_clones": 343,
     "top_referrers": [
       {
         "referrer": "github.com",
